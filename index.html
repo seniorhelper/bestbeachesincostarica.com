@@ -154,7 +154,7 @@ p.t strong{color:var(--ink);}
 .chead{text-align:center;max-width:760px;margin:0 auto 50px;}
 .chead .lead{margin-inline:auto;}
 .band-deep{background:linear-gradient(170deg,var(--deep),var(--abyss));color:var(--foam);}
-.band-deep h2.s{color:var(--shell);} .band-deep .lead,.band-deep p.t{color:rgba(191,240,239,.82);}
+.band-deep h2.s{color:var(--shell);} .band-deep .lead,.band-deep p.t{color:rgba(191,240,239,.82);} .band-deep p.t strong{color:#fff;}
 .band-deep .ey{color:var(--aqua);} .band-deep .ey::before{background:var(--aqua);}
 .band-shell{background:var(--shell);}
 
@@ -340,7 +340,11 @@ footer{background:var(--abyss);color:rgba(191,240,239,.6);padding:62px 0 26px;}
 .btn-coral{background:var(--coral-deep);} .btn-coral:hover{background:#c93a20;}
 footer,.fbrand p,.fcol ul a{color:rgba(225,245,245,.82);} .lfine{color:rgba(225,245,245,.85);}
 .srcline{font-size:.92rem;color:var(--ink-soft);} .srcline a{color:var(--sea);}
+nav.nv{gap:18px;} nav.nv a{white-space:nowrap;font-size:14px;}
+@media(min-width:900px){.opts{grid-template-columns:repeat(3,1fr);} .coast-grid{grid-template-columns:repeat(2,1fr);}}
 @media(max-width:1180px){nav.nv,.hphone{display:none;} .ham{display:flex;}}
+@media(max-width:620px){header .hr .btn-coral{display:none;} .sun{display:none;}}
+@media(max-width:400px){header .brand .bt b{font-size:18px;}}
 @media(max-width:620px){.finder-row{grid-template-columns:1fr;} .hero{padding-top:46px;} .hero-btns{margin-bottom:44px;}}
 @media (prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none;} .ticker-track,.wave,.bird,.sun-ray,.ad::after{animation:none;}}
 .heart-line{background:#101828;text-align:center;padding:12px 0 26px;font-size:14.5px}
@@ -423,7 +427,7 @@ footer,.fbrand p,.fcol ul a{color:rgba(225,245,245,.82);} .lfine{color:rgba(225,
   </div>
   <div class="sea">
     <svg viewBox="0 0 1440 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <g class="sun" transform="translate(1150 40)">
+      <g transform="translate(1150 40)"><g class="sun">
         <g class="sun-ray">
           <g stroke="#f4c95d" stroke-width="2" opacity=".5">
             <line x1="0" y1="-34" x2="0" y2="-46"/><line x1="0" y1="34" x2="0" y2="46"/>
@@ -433,7 +437,7 @@ footer,.fbrand p,.fcol ul a{color:rgba(225,245,245,.82);} .lfine{color:rgba(225,
           </g>
         </g>
         <circle r="26" fill="#f4c95d"/>
-      </g>
+      </g></g>
       <path class="bird" d="M120 56 q8 -8 16 0 q8 -8 16 0" stroke="#bff0ef" stroke-width="2.4" fill="none" opacity=".7"/>
       <path class="bird b2" d="M60 40 q6 -6 12 0 q6 -6 12 0" stroke="#bff0ef" stroke-width="2" fill="none" opacity=".5"/>
       <path class="wave w3" d="M-50 150 Q200 110 480 140 T1000 135 T1490 140 V200 H-50Z" fill="#0a9bbf" opacity=".5"/>
